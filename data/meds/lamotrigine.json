@@ -1,0 +1,58 @@
+{
+  "slug": "lamotrigine",
+  "name": "Lamotrigine",
+  "brands": "Lamictal, Lamictal XR, Lamictal ODT, Subvenite",
+  "drug_class": "Antiepileptic drug and mood stabilizer",
+  "category": "Mood stabilizers",
+  "tagline": "The bipolar med people call life-changing, with a slow start you can't skip and one rash you must never ignore.",
+  "label": {"brand": "Lamictal", "manufacturer": "GlaxoSmithKline", "effective": "2025-10-10", "setid": "d7e3572d-56fe-4727-2bb4-013ccca22678"},
+  "quick_take": [
+    "Lamotrigine started as a seizure drug and became one of the most loved bipolar medications, mostly because it guards against the depressive side of bipolar without the weight gain or sedation of many alternatives.",
+    "Its reputation comes with an asterisk: a rare but dangerous rash. The risk is tied closely to how fast the dose goes up, which is why the starting schedule is slow and non-negotiable."
+  ],
+  "approved_for": [
+    "Bipolar I disorder: long-term maintenance, to delay mood episodes after an acute episode is treated",
+    "Epilepsy, as add-on therapy (age 2 and up): partial-onset seizures, primary generalized tonic-clonic seizures, Lennox-Gastaut syndrome",
+    "Epilepsy, converting to lamotrigine alone (age 16 and up) from certain other seizure drugs"
+  ],
+  "approved_note": "The label specifically says it's not recommended for treating acute mania or mixed episodes.",
+  "how_it_works": "The exact mechanism isn't known. The leading explanation is that it blocks voltage-sensitive sodium channels, calming overactive neurons and reducing glutamate release.",
+  "onset": "There's no fast start. The dose has to climb slowly over about 5 to 6 weeks to reach a typical target, and the mood benefit builds over weeks to months. It's a long-game drug.",
+  "common_side_effects": ["nausea", "insomnia", "sleepiness", "back pain", "fatigue", "rash", "runny nose", "abdominal pain", "dry mouth"],
+  "common_note": "These are the reactions over 5% in the label's bipolar trials. In epilepsy trials, dizziness, headache, double vision, unsteadiness and blurred vision were more common.",
+  "how_long": "Dizziness and nausea are often dose-related and ease as the body adjusts. Any new rash, especially in the first 2 to 8 weeks, needs a call to the prescriber that day, not a wait-and-see.",
+  "boxed_warning": "Serious skin rashes, including Stevens-Johnson syndrome, which can require hospitalization and can be fatal. The label puts the rate at about 0.08% to 0.3% in adults and 0.3% to 0.8% in children. Risk is higher when lamotrigine is combined with valproate, or when the starting dose or the rate of increase goes beyond what's recommended.",
+  "serious": [
+    {"t": "Multiorgan hypersensitivity (DRESS)", "d": "Fever, swollen lymph nodes and organ involvement, sometimes without a rash at first."},
+    {"t": "Hemophagocytic lymphohistiocytosis (HLH)", "d": "A rare, life-threatening immune reaction. Fever with rash or unexplained illness needs prompt evaluation."},
+    {"t": "Heart rhythm and conduction", "d": "Lab testing showed Class IB antiarrhythmic activity. The label warns of possible proarrhythmia and sudden death in people with significant structural or functional heart disease, such as heart failure, valve disease, conduction disease or Brugada syndrome."},
+    {"t": "Blood disorders and aseptic meningitis", "d": "Both are rare and listed in the label."},
+    {"t": "Suicidal thoughts", "d": "This is a class warning for all antiepileptic drugs."},
+    {"t": "Withdrawal seizures", "d": "Don't stop it abruptly. Taper over about 2 weeks unless safety requires otherwise."},
+    {"t": "Medication mix-ups", "d": "The label warns that the Lamictal and lamotrigine names get confused with other drugs, and the formulations with each other. Check your tablets' markings."}
+  ],
+  "interactions": [
+    "Valproate roughly doubles lamotrigine levels, so the dose plan changes completely, and it's a listed rash risk factor.",
+    "Carbamazepine, phenytoin, phenobarbital and primidone lower lamotrigine levels.",
+    "Estrogen-containing birth control lowers lamotrigine levels. During the pill-free week, levels can rise as much as twofold, sometimes enough to cause dizziness or double vision.",
+    "Other sodium-channel blockers may add to the heart-rhythm risk."
+  ],
+  "pearls": [
+    "Starter kits exist for a reason. The schedule depends on whether someone also takes valproate or an enzyme inducer, so use the right kit.",
+    "If someone has been off lamotrigine for more than 5 half-lives (often just a few days), the label says to restart the titration from the beginning. Do not restart at the old dose.",
+    "Starting or stopping birth control means the lamotrigine dose may need to change. Patients rarely connect the two, so ask.",
+    "A rash in the first two months: stop, call and get seen. Most rashes turn out benign, but nobody can tell from a phone call."
+  ],
+  "people": [
+    {"theme": "Why people love it", "quote": "it's a great bipolar medicine - a true mood stabiliser.", "where": "r/bipolar2", "url": "https://www.reddit.com/r/bipolar2/comments/w6sbj4/whats_everyones_experience_with_lamotrigine/"},
+    {"theme": "The community already knows the rule", "quote": "Titration in the beginning is very important not to get rash.", "where": "r/bipolar2", "url": "https://www.reddit.com/r/bipolar2/comments/16ztrpi/just_got_prescribed_lamictal_what_side_effects/"},
+    {"theme": "When the rash does happen, it can move fast", "quote": "the rash started within 12 hours", "where": "r/bipolar2, after a dose increase", "url": "https://www.reddit.com/r/bipolar2/comments/1bujq1s/im_so_so_scared_of_lamotrigine/"},
+    {"theme": "The fear is real, and it stops people from starting", "quote": "was prescribed lamictal and I'm too scared to take it", "where": "r/bipolar2 (thread title)", "url": "https://www.reddit.com/r/bipolar2/comments/1fwy480/was_prescribed_lamictal_and_im_too_scared_to_take/"}
+  ],
+  "people_note": "Some users talk about restarting lamotrigine after a rash. That's a specialist decision. The label says not to restart after a rash-related stop unless the benefit clearly outweighs the risk.",
+  "court": [
+    {"year": "2015", "title": "Lamictal pay-for-delay: a non-cash deal still counts", "d": "Drug wholesalers sued GSK and Teva over a patent settlement in which, they alleged, GSK agreed not to launch its own authorized generic so Teva's generic could have the market to itself, delaying competition. The Third Circuit ruled in 2015 that a deal like this can be an illegal 'payment' even with no cash involved, and revived the case.", "url": "https://law.justia.com/cases/federal/appellate-courts/ca3/14-1243/14-1243-2015-06-26.html", "source": "King Drug Co. of Florence v. SmithKline Beecham, 3d Cir. No. 14-1243"},
+    {"year": "2018–2021", "title": "The class fight", "d": "A class of direct purchasers was certified in 2018. The Third Circuit vacated that in 2020, and in April 2021 the district court denied certification for purchasers of generic lamotrigine. Later developments weren't confirmed for this page.", "url": "https://www.sec.gov/Archives/edgar/data/1131399/000113139924000007/gsk-20231231.htm", "source": "GSK annual report (Form 20-F), 2023"}
+  ],
+  "related": ["quetiapine", "aripiprazole"]
+}

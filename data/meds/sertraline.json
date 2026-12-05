@@ -1,0 +1,59 @@
+{
+  "slug": "sertraline",
+  "name": "Sertraline",
+  "brands": "Zoloft",
+  "drug_class": "Selective serotonin reuptake inhibitor (SSRI)",
+  "category": "Antidepressants",
+  "tagline": "The workhorse SSRI. Six approved uses, a famously rough first couple of weeks, and a lot of people who say it gave them their life back.",
+  "label": {"brand": "Zoloft", "manufacturer": "Viatris Specialty", "effective": "2023-08-08", "setid": "fda754f6-d0f3-4dce-a17a-927d64f912f7"},
+  "quick_take": [
+    "Sertraline is one of the most prescribed antidepressants in the U.S., and it covers more ground than most: depression, OCD, panic, PTSD, social anxiety and PMDD are all on the label.",
+    "The catch is the start. Stomach upset and a temporary spike in anxiety are common in the first weeks, right when people need it most and before the benefit kicks in. Knowing that ahead of time is half the battle."
+  ],
+  "approved_for": [
+    "Major depressive disorder (MDD)",
+    "Obsessive-compulsive disorder (OCD)",
+    "Panic disorder",
+    "Posttraumatic stress disorder (PTSD)",
+    "Social anxiety disorder",
+    "Premenstrual dysphoric disorder (PMDD)"
+  ],
+  "how_it_works": "Sertraline blocks the serotonin transporter, so serotonin stays in the synapse longer. The benefit lags behind that immediate effect, which is why the first weeks feel like side effects without the payoff.",
+  "onset": "Side effects come first, usually in week one. Many people notice less anxiety or better sleep in 2 to 4 weeks. Full benefit for depression often takes 6 to 8 weeks, and OCD can take longer.",
+  "common_side_effects": ["nausea", "diarrhea or loose stools", "tremor", "indigestion", "decreased appetite", "excessive sweating", "ejaculation failure", "decreased libido"],
+  "common_note": "These are the reactions the Zoloft label lists at 5% or more and at least twice the placebo rate, pooled across all six uses.",
+  "how_long": "Stomach symptoms and early jitteriness usually ease over 1 to 3 weeks and can briefly return after a dose increase. Sexual side effects are the ones most likely to stick around.",
+  "boxed_warning": "Suicidal thoughts and behaviors: antidepressants increased this risk in pediatric and young adult patients in short-term studies. Everyone on an antidepressant should be watched for worsening mood or new suicidal thoughts.",
+  "serious": [
+    {"t": "Serotonin syndrome", "d": "The risk rises when it's combined with other serotonergic drugs. The label names triptans, tricyclics, fentanyl, lithium, tramadol, meperidine, methadone, tryptophan, buspirone, amphetamines and St. John's Wort."},
+    {"t": "Bleeding", "d": "Risk goes up with aspirin, NSAIDs, other antiplatelet drugs, warfarin and other anticoagulants."},
+    {"t": "Mania or hypomania", "d": "It can trigger mania in people with bipolar disorder, so screening before starting matters."},
+    {"t": "Discontinuation syndrome", "d": "Stopping suddenly can cause dizziness, irritability, 'brain zaps' and flu-like symptoms. The label recommends a gradual reduction whenever possible."},
+    {"t": "Low sodium", "d": "Hyponatremia is more likely in older adults and people on diuretics."},
+    {"t": "Other label warnings", "d": "Seizures, angle-closure glaucoma, QTc prolongation, sexual dysfunction, and false-positive urine screens for benzodiazepines."}
+  ],
+  "interactions": [
+    "MAOIs, including linezolid and IV methylene blue: contraindicated during and within 14 days.",
+    "Pimozide: contraindicated because of QT prolongation risk.",
+    "Sertraline inhibits CYP2D6, so substrates of that enzyme may need lower doses.",
+    "The oral solution contains alcohol, so it's contraindicated with disulfiram."
+  ],
+  "pearls": [
+    "Warn people before the first dose that anxiety can get worse before it gets better. Patients who expect it are much less likely to quit in week one.",
+    "Taking it with food helps the nausea. If it keeps you up at night, take it in the morning.",
+    "The oral concentrate must be diluted before taking. Don't squirt it straight in your mouth.",
+    "Don't stop it cold. Taper with the prescriber, even if you feel great.",
+    "If a positive benzodiazepine screen doesn't fit the story, sertraline is a known cause of false positives."
+  ],
+  "people": [
+    {"theme": "It can get worse before it gets better", "quote": "My anxiety and depression got WAY worse.", "where": "r/zoloft, about the first two weeks", "url": "https://www.reddit.com/r/zoloft/comments/st3tt0/the_first_two_weeks_on_sertraline/"},
+    {"theme": "Relief tends to come gradually", "quote": "It was gradual. At first, it was not having panic attacks so frequently.", "where": "r/zoloft", "url": "https://www.reddit.com/r/zoloft/comments/ueo1n1/did_your_zoloft_take_effect_gradually_or_was_it/"},
+    {"theme": "Week one is a common breaking point", "quote": "First weeks can be really brutal and that's very common.", "where": "r/Anxiety", "url": "https://www.reddit.com/r/Anxiety/comments/1o2v3l8/first_week_on_zoloft_this_is_brutal/"},
+    {"theme": "The community's own starter guide", "quote": "12 things I wish I knew before starting Zoloft/Sertraline", "where": "r/zoloft (thread title)", "url": "https://www.reddit.com/r/zoloft/comments/s3chx0/tips_for_new_starters_12_things_i_wish_i_knew/"}
+  ],
+  "people_note": "Almost every success story mentions surviving the first two to three weeks. Some people also report feeling different after switching generic manufacturers. If that happens, a pharmacist can often keep you on the same manufacturer.",
+  "court": [
+    {"year": "2016–2017", "title": "Zoloft birth defects litigation dismissed", "d": "More than 300 lawsuits claimed Zoloft taken in early pregnancy caused heart defects in babies. The federal judge excluded the plaintiffs' key expert and dismissed the cases in April 2016, and the Third Circuit Court of Appeals upheld that in June 2017. Pfizer won.", "url": "https://law.justia.com/cases/federal/appellate-courts/ca3/16-2247/16-2247-2017-06-02.html", "source": "Third Circuit opinion, No. 16-2247"}
+  ],
+  "related": ["bupropion"]
+}

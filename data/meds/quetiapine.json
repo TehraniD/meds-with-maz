@@ -1,0 +1,56 @@
+{
+  "slug": "quetiapine",
+  "name": "Quetiapine",
+  "brands": "Seroquel, Seroquel XR",
+  "drug_class": "Atypical (second-generation) antipsychotic",
+  "category": "Antipsychotics",
+  "tagline": "Approved for schizophrenia and bipolar disorder, famous for knocking people out, and at the center of a $520 million settlement over how it was sold.",
+  "label": {"brand": "Seroquel", "manufacturer": "H2-Pharma", "effective": "2026-04-10", "setid": "8ae62aaf-f8c5-417f-baac-0098369ca322"},
+  "quick_take": [
+    "Quetiapine is a real antipsychotic with real approvals: schizophrenia, bipolar mania and bipolar depression. Most people know it as 'the Seroquel I take for sleep' because it's strongly sedating, even at low doses.",
+    "That sleep reputation is complicated. Sleep isn't an approved use, the metabolic side effects don't care what dose you call 'low,' and the company paid $520 million in 2010 over marketing it for off-label uses including insomnia."
+  ],
+  "approved_for": [
+    "Schizophrenia (adults and adolescents 13 to 17)",
+    "Bipolar I disorder, manic episodes, alone or added to lithium or divalproex",
+    "Bipolar disorder, depressive episodes"
+  ],
+  "approved_note": "Seroquel XR, a separate product, also has an approval as an add-on for major depression. Insomnia isn't an approved use for either.",
+  "how_it_works": "Quetiapine blocks dopamine D2 and serotonin 5-HT2A receptors, the usual atypical antipsychotic profile. It also strongly blocks histamine H1 receptors, which explains the heavy sedation and much of the appetite increase.",
+  "onset": "Sleepiness hits with the first dose. Effects on mania or psychosis show over days to weeks, and depression benefit over a few weeks.",
+  "common_side_effects": ["sleepiness", "dry mouth", "dizziness", "constipation", "weakness", "abdominal pain", "lightheadedness on standing", "sore throat", "weight gain", "lethargy", "raised liver enzyme (ALT)", "indigestion"],
+  "common_note": "These are the adult reactions the label lists at 5% or more and at least twice placebo. In the bipolar depression trials, 57% of people on quetiapine reported sleepiness and 44% dry mouth.",
+  "how_long": "Morning grogginess often improves over the first weeks, and taking it earlier in the evening helps. Weight gain and blood sugar or cholesterol changes are not short-term effects. They build over time and need monitoring.",
+  "boxed_warning": "Two boxed warnings. (1) Older adults with dementia-related psychosis treated with antipsychotics have a higher risk of death, and quetiapine isn't approved for that use. (2) Suicidal thoughts and behaviors: antidepressants increased this risk in children, adolescents and young adults, and patients of every age need monitoring.",
+  "serious": [
+    {"t": "Metabolic changes", "d": "High blood sugar and diabetes, worse cholesterol and triglycerides, and weight gain. Check weight, glucose and lipids at baseline and over time."},
+    {"t": "Neuroleptic malignant syndrome (NMS)", "d": "Fever, rigidity and confusion. This is an emergency."},
+    {"t": "Tardive dyskinesia", "d": "Involuntary movements that can become permanent. The risk grows with time and total dose."},
+    {"t": "Low blood pressure and falls", "d": "Dizziness or fainting on standing, especially early on. Falls are a real risk in older adults."},
+    {"t": "Cataracts", "d": "Lens changes were seen with long-term use. The label recommends an eye exam at the start and every 6 months."},
+    {"t": "Low white blood cells, low thyroid hormone, QT prolongation, seizures", "d": "All appear in the label's warnings."},
+    {"t": "Anticholinergic effects", "d": "Use caution with urinary retention, an enlarged prostate, constipation, or other anticholinergic drugs."}
+  ],
+  "interactions": [
+    "Strong CYP3A4 inhibitors (ketoconazole, ritonavir): the label says cut the quetiapine dose to one sixth.",
+    "Strong CYP3A4 inducers (phenytoin, rifampin, St. John's Wort): the dose may need to go up as much as fivefold, and back down within 7 to 14 days of stopping the inducer.",
+    "Other sedatives and alcohol add to the drowsiness."
+  ],
+  "pearls": [
+    "Asking 'Is this for sleep?' is fair. Low-dose quetiapine for insomnia is off-label, and the metabolic risks still apply. That's a conversation for the prescriber, not a reason to stop on your own.",
+    "Stand up slowly, especially in the first weeks and after dose increases.",
+    "Get the eye exam. Hardly anyone knows the label recommends one every 6 months.",
+    "Missing doses or stopping suddenly can bring rebound insomnia, nausea and irritability. Plan any stop with the prescriber."
+  ],
+  "people": [
+    {"theme": "Even low doses aren't weight-neutral for everyone", "quote": "Lots of people take 25 mg for sleep", "where": "r/BipolarReddit, about weight gain at the lowest dose", "url": "https://www.reddit.com/r/BipolarReddit/comments/1b4262t/did_you_gain_weight_on_the_lowest_dose_of_seroquel/"},
+    {"theme": "The cravings are the story", "quote": "constant sugar cravings where you are tempted to gorge on carbs", "where": "r/BipolarReddit", "url": "https://www.reddit.com/r/BipolarReddit/comments/1alvokj/just_got_prescribed_seroquel_xr_does_it_cause/"},
+    {"theme": "Rebound insomnia when it's missed", "quote": "crazy insomnia when stopping it or if you miss a dose", "where": "r/BipolarReddit", "url": "https://www.reddit.com/r/BipolarReddit/comments/1ae135u/seroquel_weight_gain/"},
+    {"theme": "A practical timing trick", "quote": "Only when I'm actually tired.", "where": "r/bipolar2, on when they take it", "url": "https://www.reddit.com/r/bipolar2/comments/u5mk54/anyone_else_on_seroquel_quetiapine_how_do_deal/"}
+  ],
+  "people_note": "Two themes dominate: it works for sleep and mood, and the appetite is brutal. Plenty of people decide the trade is worth it. They do better when they go in knowing about the cravings.",
+  "court": [
+    {"year": "2010", "title": "AstraZeneca pays $520 million", "d": "AstraZeneca settled federal allegations that it illegally marketed Seroquel for uses the FDA never approved, causing false claims to Medicare, Medicaid and other programs. The government also alleged that it paid doctors to promote those uses. At the time, it was the largest civil-only settlement of off-label marketing claims.", "url": "https://www.justice.gov/opa/pr/2010/April/10-civ-487.html", "source": "U.S. Department of Justice"}
+  ],
+  "related": ["aripiprazole", "lamotrigine"]
+}

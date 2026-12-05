@@ -1,0 +1,56 @@
+{
+  "slug": "bupropion",
+  "name": "Bupropion",
+  "brands": "Wellbutrin, Wellbutrin SR, Wellbutrin XL, Aplenzin, Forfivo XL; Zyban for quitting smoking",
+  "drug_class": "Aminoketone antidepressant (NDRI)",
+  "category": "Antidepressants",
+  "tagline": "The antidepressant that skips serotonin. More get-up-and-go, fewer bedroom complaints, and a seizure warning you actually need to respect.",
+  "label": {"brand": "Wellbutrin XL", "manufacturer": "Bausch Health US", "effective": "2026-02-10", "setid": "a435da9d-f6e8-4ddc-897d-8cd2bf777b21"},
+  "quick_take": [
+    "Bupropion is the odd one out among antidepressants. It works on norepinephrine and dopamine instead of serotonin, which is why people often describe it as energizing rather than calming.",
+    "That's also the trade-off. The same push that helps with low energy and motivation can make anxiety and insomnia worse in the first weeks, and the dose has a ceiling because seizure risk climbs with it."
+  ],
+  "approved_for": [
+    "Major depressive disorder (MDD)",
+    "Preventing seasonal affective disorder episodes (Wellbutrin XL)",
+    "Smoking cessation, sold separately as Zyban (same drug, different product)"
+  ],
+  "how_it_works": "The label says the exact mechanism isn't known, but bupropion and its metabolites block the reuptake of norepinephrine and dopamine. It has essentially no direct serotonin effect, which is a big part of why its side-effect profile looks so different from SSRIs.",
+  "onset": "Sleep and energy changes can show up within days. The mood effect usually builds over 4 to 6 weeks. Some people feel unusually good in week one and then dip back down; that early lift isn't the drug failing, it just isn't the full effect yet.",
+  "common_side_effects": ["dry mouth", "nausea", "insomnia", "dizziness", "sore throat", "abdominal pain", "agitation", "anxiety", "tremor", "palpitations", "sweating", "ringing in the ears", "muscle aches", "loss of appetite", "urinary frequency", "rash"],
+  "common_note": "These are the reactions the Wellbutrin XL label lists at 5% or more and at least twice the placebo rate.",
+  "how_long": "Jitteriness, insomnia and dry mouth often settle within the first 1 to 2 weeks. Taking it in the morning, as the XL label directs, protects sleep.",
+  "boxed_warning": "Suicidal thoughts and behaviors: antidepressants increased this risk in children, adolescents and young adults in short-term trials. Everyone starting an antidepressant should be watched closely for worsening mood or new suicidal thoughts, especially in the first weeks and after dose changes.",
+  "serious": [
+    {"t": "Seizures", "d": "Risk goes up with dose. It's contraindicated in seizure disorders, in current or past bulimia or anorexia, and during abrupt withdrawal from alcohol, benzodiazepines, barbiturates or antiepileptic drugs."},
+    {"t": "Blood pressure", "d": "Bupropion can raise blood pressure. The label says to check it before starting and periodically after."},
+    {"t": "Mania or hypomania", "d": "Like other antidepressants, it can flip someone with undiagnosed bipolar disorder into mania. Screening matters."},
+    {"t": "Psychosis and other neuropsychiatric reactions", "d": "Delusions, hallucinations and paranoia have been reported. They're uncommon, but they need a call to the prescriber."},
+    {"t": "Angle-closure glaucoma", "d": "Pupil dilation can trigger an attack in people with anatomically narrow angles."},
+    {"t": "MAOIs", "d": "Using an MAOI with bupropion, or within 14 days of either, is contraindicated because of hypertensive reactions."}
+  ],
+  "interactions": [
+    "Bupropion inhibits CYP2D6, so it can raise levels of drugs that depend on that enzyme, including several antidepressants, antipsychotics and beta-blockers. The label says doses of those may need to come down.",
+    "Drugs that need CYP2D6 to become active, tamoxifen being the classic example, may work less well.",
+    "Anything that lowers the seizure threshold stacks with bupropion's own risk.",
+    "It can cause false-positive urine drug screens for amphetamines."
+  ],
+  "pearls": [
+    "XL tablets go down whole. Crushing, splitting or chewing defeats the extended release and dumps the dose at once.",
+    "IR, SR and XL are the same drug on different schedules. A switch between them is a prescriber decision, not a pharmacy swap.",
+    "If a patient on bupropion fails a urine screen for amphetamines, ask about this drug before anyone assumes misuse.",
+    "Heavy drinkers shouldn't stop drinking abruptly while on it. That combination is a listed seizure risk."
+  ],
+  "people": [
+    {"theme": "Some people feel it fast", "quote": "From day 2 I had more energy and motivation", "where": "r/bupropion", "url": "https://www.reddit.com/r/bupropion/comments/p4rsb7/any_consensus_on_the_path_of_the_first_46_weeks/"},
+    {"theme": "The first week can be rough", "quote": "Most people I know on Wellbutrin had a rough first week.", "where": "r/bupropion", "url": "https://www.reddit.com/r/bupropion/comments/1i2w53r/second_day_on_wellbutrin_how_was_your_first_few/"},
+    {"theme": "Early side effects tend to fade", "quote": "intense acid reflux for the first month, which subsided", "where": "r/bupropion", "url": "https://www.reddit.com/r/bupropion/comments/1amst5q/wellbutrin_success_stories_side_effects/"},
+    {"theme": "When it works, people say so", "quote": "1 month in and I feel alive again", "where": "r/bupropion (thread title)", "url": "https://www.reddit.com/r/bupropion/comments/1j8rllx/welp_1_month_in_and_i_feel_alive_again/"}
+  ],
+  "people_note": "The pattern across these threads: a bumpy first one to two weeks, then either a clear win or a clear 'not for me.' Anxiety getting worse early is the most common complaint.",
+  "court": [
+    {"year": "2012", "title": "GlaxoSmithKline pays $3 billion", "d": "GSK pleaded guilty and paid $3 billion, then the largest health care fraud settlement in U.S. history. Part of it covered promoting Wellbutrin from 1999 to 2003 for uses it wasn't approved for, including weight loss, sexual dysfunction, addiction and ADHD.", "url": "https://www.justice.gov/opa/pr/glaxosmithkline-plead-guilty-and-pay-3-billion-resolve-fraud-allegations-and-failure-report", "source": "U.S. Department of Justice"},
+    {"year": "2012–2013", "title": "A generic that didn't measure up: Budeprion XL 300", "d": "After patients reported their depression coming back when switched to generic Budeprion XL 300 mg, FDA testing found it released less drug, more slowly, than Wellbutrin XL 300. FDA pulled it in 2012 and formally withdrew approval in 2013. A second 300 mg generic was later withdrawn for the same reason.", "url": "https://www.fda.gov/drugs/drugsafety/postmarketdrugsafetyinformationforpatientsandproviders/ucm322161.htm", "source": "FDA"}
+  ],
+  "related": ["sertraline"]
+}

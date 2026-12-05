@@ -1,0 +1,57 @@
+{
+  "slug": "aripiprazole",
+  "name": "Aripiprazole",
+  "brands": "Abilify, Abilify Maintena, Abilify Asimtufii, Aristada (a related prodrug)",
+  "drug_class": "Atypical antipsychotic (dopamine partial agonist)",
+  "category": "Antipsychotics",
+  "tagline": "The 'activating' antipsychotic. Less sedation and usually less weight gain than its cousins, but watch for akathisia and for compulsive urges nobody warned you about.",
+  "label": {"brand": "Abilify (tablets)", "manufacturer": "Otsuka America Pharmaceutical", "effective": "2025-01-29", "setid": "c040bd1d-45b7-49f2-93ea-aed7220b30ac"},
+  "quick_take": [
+    "Aripiprazole works differently from most antipsychotics. It's a partial agonist, turning dopamine signaling down where there's too much and up a little where there's too little. That's part of why it's less sedating and why it's used as an add-on for depression.",
+    "Two things matter most. Akathisia, an inner restlessness that makes sitting still feel unbearable, is common and often mistaken for anxiety. And the label now warns about compulsive gambling, shopping, eating and sexual urges, which became the basis for thousands of lawsuits."
+  ],
+  "approved_for": [
+    "Schizophrenia",
+    "Bipolar I disorder: acute manic and mixed episodes",
+    "Add-on treatment for major depressive disorder",
+    "Irritability associated with autistic disorder",
+    "Tourette's disorder"
+  ],
+  "how_it_works": "The label says its effect may come from partial agonist activity at dopamine D2 and serotonin 5-HT1A receptors combined with blocking serotonin 5-HT2A receptors.",
+  "onset": "Akathisia, if it happens, tends to appear in the first days to weeks or after a dose increase. Benefit for psychosis or mania builds over days to weeks.",
+  "common_side_effects": ["nausea", "vomiting", "constipation", "headache", "dizziness", "akathisia", "anxiety", "insomnia", "restlessness"],
+  "common_note": "These are the reactions the label lists at 10% or more in adult clinical trials. In children and teens, sleepiness, movement side effects, increased appetite and weight gain were more common.",
+  "how_long": "Nausea and headache often fade early. Akathisia sometimes eases, but it shouldn't just be endured: dose changes or added treatments can help, so tell the prescriber.",
+  "boxed_warning": "Two boxed warnings. (1) Older adults with dementia-related psychosis treated with antipsychotics have a higher risk of death, and aripiprazole isn't approved for that use. (2) Suicidal thoughts and behaviors with antidepressant use in children, adolescents and young adults. This applies because aripiprazole is used alongside antidepressants for depression.",
+  "serious": [
+    {"t": "Pathological gambling and other compulsive behaviors", "d": "Compulsive gambling, shopping, eating and sexual urges have been reported. The label says to consider lowering the dose or stopping."},
+    {"t": "Neuroleptic malignant syndrome (NMS)", "d": "Fever, rigidity and confusion. This is an emergency."},
+    {"t": "Tardive dyskinesia", "d": "Involuntary movements that can become permanent."},
+    {"t": "Metabolic changes", "d": "Blood sugar, lipid and weight changes can happen. Aripiprazole is generally gentler here than some alternatives, but it isn't exempt."},
+    {"t": "Stroke risk in older adults with dementia", "d": "Seen in placebo-controlled trials in this population."},
+    {"t": "Low blood pressure, falls, low white blood cells, seizures", "d": "All appear in the label's warnings."}
+  ],
+  "interactions": [
+    "Known CYP2D6 poor metabolizers: half the usual dose.",
+    "Strong CYP2D6 or CYP3A4 inhibitors: half the usual dose.",
+    "Both, or a poor metabolizer also taking a strong CYP3A4 inhibitor: a quarter of the usual dose.",
+    "Strong CYP3A4 inducers such as carbamazepine or rifampin: double the usual dose over 1 to 2 weeks."
+  ],
+  "pearls": [
+    "'I can't sit still' or 'I feel like crawling out of my skin' is akathisia until proven otherwise. Name it for patients so they report it instead of quitting or getting labeled anxious.",
+    "Ask directly about new urges to gamble, shop, binge or seek sex. People rarely connect them to a medication and may be ashamed to bring it up.",
+    "Watch for interactions with fluoxetine and paroxetine. Both are strong CYP2D6 inhibitors, and both are commonly paired with aripiprazole for depression."
+  ],
+  "people": [
+    {"theme": "What akathisia actually feels like", "quote": "It felt like my body was on fire when I sat still.", "where": "r/bipolar2", "url": "https://www.reddit.com/r/bipolar2/comments/1equvlz/is_this_akathisia_from_abilify/"},
+    {"theme": "It gets misread", "quote": "three doctors thought I was crazy and it was my anxiety", "where": "r/bipolar2", "url": "https://www.reddit.com/r/bipolar2/comments/13hgbaa/abilify_and_akathisia_will_it_get_better/"},
+    {"theme": "It often lifts after stopping", "quote": "I improved within 48 hours after stopping the medication!", "where": "r/Abilify_Aripiprazole", "url": "https://www.reddit.com/r/Abilify_Aripiprazole/comments/1qqp1qo/akathisia_caused_by_abilify_sos/"},
+    {"theme": "But not for everyone", "quote": "aripiprazole was the only antipsychotic that didn't give me akathisia", "where": "r/Akathisia", "url": "https://www.reddit.com/r/Akathisia/comments/1pdeb51/people_who_experienced_akathisia_from_a/"}
+  ],
+  "people_note": "Akathisia dominates these threads, and the recurring frustration is not being believed. The other side matters too: plenty of people do well on it for years.",
+  "court": [
+    {"year": "2007", "title": "Bristol-Myers Squibb settles off-label marketing charges", "d": "Bristol-Myers Squibb, which co-marketed Abilify in the U.S., agreed to pay more than $500 million to settle federal charges that it illegally marketed the drug, including to pediatric doctors.", "url": "https://kqed.org/futureofyou/443739/hundreds-claim-anti-depressant-drug-triggered-compulsive-behavior", "source": "KQED reporting"},
+    {"year": "2016–2019", "title": "The compulsive gambling MDL", "d": "Thousands of people sued Bristol-Myers Squibb and Otsuka, alleging Abilify caused compulsive gambling, shopping, sex and eating, and that the companies failed to warn them. The federal cases were consolidated as MDL No. 2734 in the Northern District of Florida. In February 2019 the companies signed a confidential master settlement covering the MDL and the state cases, while denying wrongdoing.", "url": "https://www.flnd.uscourts.gov/sites/flnd/files/mdl/1135_-_Order_Regarding_Settlement_Agreement_and_Deadlines.pdf", "source": "N.D. Fla. order on settlement, MDL No. 2734"}
+  ],
+  "related": ["quetiapine", "lamotrigine"]
+}
